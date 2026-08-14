@@ -19,41 +19,35 @@ AI（人工知能）・機械学習 » AIアノテーション
 
 ▼経歴
 情報工学系の大学院を修了（数理最適化を専攻、国際会議での論文発表2本）
-→リクルート（データサイエンティスト）
-→LINEヤフー（機械学習エンジニア）※現職
-＋AIスタートアップにてAIエンジニアとして業務委託中（2025年12月〜）
+→リクルート
+→LINEヤフー
+＋AIスタートアップにてAIエンジニアとして業務委託
 
 ▼副業・受託・個人開発実績
-・AIスタートアップでのAIエンジニア業務委託（2025年12月〜現在）
-　- 製造業向けAIシステム（カタログ読み取り・図面の差分比較・回路自動設計支援）のPoC・実験・モックアプリ開発
+・AIスタートアップでのAIエンジニア業務委託
+　- 製造業向けAIシステムのPoC・実験・モックアプリ開発
 　- LLM/VLM活用、AIエージェント開発、画像処理、Terraformによる環境構築
 　- ※秘密保持契約のため詳細は割愛
-・住まい選びの意思決定を支援するWebサービス「どこ住む」を個人開発・運営中（2026年7月公開）
-　- 複数拠点への所要時間をもとにエリアを統合分析。住宅ローンシミュレータも搭載（https://doccosuum.pages.dev）
-　- TypeScript + Vite + Cloudflare Pages。企画から開発・デプロイ・マーケティングまですべて一人で担当
-・生成AIを活用した自動マーケティング分析API・Webアプリ開発（2025年・受託案件）
-　- Python + FastAPI + GCP + LLM（OpenAI API）+ LangChain
-　- PoC・要件定義・設計・実装・デプロイまでを一人称で担当し、分析工数を削減
+・住まい選びの意思決定を支援するWebサービス「どこ住む」を個人開発・運営中
+　- 複数拠点への所要時間をもとにエリアを統合分析
+・生成AIを活用した自動マーケティング分析API・Webアプリ開発
 
 ▼本業での経験
 ・SEO, CMなどマーケティング施策の効果検証
 ・機械学習レコメンドモデル開発およびAPI/バッチ開発
 ・店舗需要予測モデル開発
 ・広告ターゲティング機械学習モデル開発
-・広告配信におけるLLM Judge（LLM-as-a-Judge）オフライン評価システムの構築
+・広告配信におけるLLM Judgeオフライン評価システムの構築
 ・業務効率化や、機械学習モデル精度向上のための生成AIの活用（要件定義〜実装までを経験）
 
 ▼技術・スキル面
 ・機械学習モデル開発
-　- PyTorch, TensorFlow, LightGBM, Transformers などのMLライブラリ
 　- ドメイン知識や仮説に基づいた特徴量設計・検証を行い、ビジネス課題に直結するモデルを開発
 ・生成AI・LLM/VLM活用
-　- OpenAI API, LangChain によるワークフロー構築、プロンプト設計
+　- ワークフロー構築、プロンプト設計
 　- LLM/VLMを活用した手法検証、AIエージェント開発、LLM-as-a-Judge評価
 ・データパイプライン構築
-　- BigQuery, SQL, PySpark, Hive, Airflow
 ・API・Webアプリ開発
-　- FastAPI, TypeScript, Vite, Docker
 　- 他システムとのインターフェース設計を含め、要件定義〜実装・テストまでを一貫して担当
 ・インフラ
 　- AWS(ECS), GCP, Kubernetes, Terraform, Cloudflare
@@ -65,11 +59,6 @@ AI（人工知能）・機械学習 » AIアノテーション
 ▼資格
 ・応用情報技術者試験
 ・Kaggle Expert
-
-▼リンク
-・ポートフォリオ: https://yamaguchi-milkcocholate.github.io/portfolio/
-・GitHub: https://github.com/yamaguchi-milkcocholate
-・note: https://note.com/tepp_yama_blog
 
 ▼活動時間/連絡について
 平日:5:00 ~ 7:00、17:00~

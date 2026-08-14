@@ -171,9 +171,12 @@ index.html                       work.html
 --bg:#111214; --surface:#191B1E; --text:#F2F1ED; --text-mute:#9AA0A6;
 --line:#2B2E33; --accent:#7C9BFF;
 
-/* Type */
---font-sans: "Inter", "Noto Sans JP", system-ui, sans-serif;
---font-mono: "IBM Plex Mono", ui-monospace, monospace;  /* 年号・数値・技術タグ */
+/* Type — Google Fonts。Inter / Roboto / Arial は使わない（没個性のため） */
+--font-mincho: "Zen Old Mincho", serif;             /* 見出し（案1a・1b） */
+--font-sans:   "Zen Kaku Gothic New", system-ui, sans-serif;   /* 本文 */
+--font-sans-t: "IBM Plex Sans JP", system-ui, sans-serif;      /* 見出し・本文（案1c） */
+--font-serif:  "Newsreader", serif;                 /* 英字ディスプレイ（案1b） */
+--font-mono:   "IBM Plex Mono", ui-monospace, monospace;  /* 年号・数値・ラベル */
 /* 見出し: clamp(2rem, 6vw, 4.5rem) / line-height 1.15 / letter-spacing -0.02em */
 /* 本文:   1rem–1.0625rem / line-height 1.9（日本語のため広め） */
 
@@ -242,11 +245,31 @@ index.html                       work.html
 | 6 | 「どこ住む」画像 | **用意する**（スクリーンショット撮影が必要。実績一覧の先頭級に配置） |
 | 7 | note リンク | **フッターに追加**（GitHub・メールと並べる） |
 
+## 9-2. Phase 2 の成果（2026-08-14）
+
+Claude Design プロジェクト「Portfolio 2026 — 山口哲平」に、方向性A の3解釈をヒーローとして作成した（`Hero.dc.html`）。
+
+| ID | 解釈 | 特徴 |
+|---|---|---|
+| 1a | 和文明朝 × 罫線 | `Zen Old Mincho` の大見出し。最も「読み物」寄りで落ち着く。下部にファクトライン4項目 |
+| 1b | 英字セリフ × 雑誌の扉 | `Newsreader` で名前を極大表示。日英併記が主役。個性は最も強い |
+| 1c | テクニカル・グリッド | `IBM Plex Sans JP` + 12カラムの薄い縦罫。右カラムに実績インデックスを先出し。案件発注者への情報伝達が最速 |
+
+### ここで発覚した問題: 顔写真として使っている画像
+
+`images/icon.jpeg` は**顔写真ではなく、アニメキャラクターのスクリーンショット**だった。
+
+- 第三者の著作物であり、公開サイトへの掲載は著作権上のリスクがある
+- 「要件定義からデプロイまで作り切る人」という主張と視覚的に一致せず、発注者向けの信頼性を損なう
+
+そのため3案とも人物画像は**プレースホルダー**にしてある。方針（実写に差し替え／画像なし／別のマーク）が決まり次第、確定する。
+
 ## 10. 次のステップ
 
-- [ ] **ユーザー: `/design consent` で Claude Design への接続を許可**（現在未許可のためツールが使えない）
+- [x] Claude Design への接続許可
+- [x] Phase 1-2: Design プロジェクト作成 → ヒーロー3案作成
+- [ ] ユーザー: ヒーロー案（1a / 1b / 1c）の選択、人物画像の方針決定
 - [ ] ユーザー: 「どこ住む」のスクリーンショットを用意（PC/SP どちらか1枚でよい。`images/doccosuum.png` として配置）
-- [ ] Phase 1-2: Design プロジェクト作成 → ヒーロー1枚で方向性合意
 - [ ] Phase 3-4: 全セクションのモック作成 → コメント反映
 - [ ] Phase 5: リポジトリへ移植（`index.html` → `work.html`）、旧テンプレート資産の削除、CLAUDE.md 更新
 - [ ] Phase 6: ローカル確認・機密チェック → コミット
