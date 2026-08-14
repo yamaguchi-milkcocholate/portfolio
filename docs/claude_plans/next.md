@@ -15,10 +15,15 @@
 - [x] 2. master.md のレビュー完了（サブエージェントレビュー+ユーザー確認: 稼働条件は master が正／塗り絵は掲載終了／LLM-Judge の対応メニュー明示はしない）
 - [x] 3. master.md から `offers.md`・`cloud_works.md`・`lancers.md` を再生成
 - [x] 3b. 塗り絵LINEアプリを掲載終了（work.html のセクションと images/work1/ を削除、プロフィールからも除外）
-- [ ] 4. 「どこ住む」を index.html（経歴 or 実績リンク）・work.html（実績セクション）に追加するか判断し、追加する場合は作成
-- [ ] 5. note リンクをポートフォリオ（index.html のフッター icons）に追加するか判断
+- [x] 4. 「どこ住む」を掲載（2026-08 のサイトリニューアルで実績カード＋ `work.html#doccosuum` のケーススタディとして追加）
+- [x] 5. note リンクを追加（両ページのフッター、index のヒーローにも掲載）
 - [ ] 6. `profile/prev/` の扱いを決める(そのままアーカイブ or 削除)
 - [x] 7. 整合確認（master ↔ サイト別3ファイル ↔ index.html / work.html）と機密チェックをしてコミット
+- [ ] 8. サイトリニューアル（2026-08）に伴う再整合: `master.md`「4. 実績」の並びを優先度順（業務委託 → 受託 → 個人開発）に変更したため、`offers.md` / `cloud_works.md` / `lancers.md` にも反映するか判断する
+
+## サイトリニューアル（2026-08）
+
+HTML5 UP テンプレートから離脱し、`assets/css/site.css` + 素の HTML で全面刷新した。経緯・デザイン方針は `docs/design/redesign-2026.md` を参照。
 
 ## メモ
 

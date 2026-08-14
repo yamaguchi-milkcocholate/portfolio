@@ -1,292 +1,438 @@
 <!DOCTYPE html>
-<!--
-	Read Only by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
+<html lang="ja">
   <head>
-    <title>Teppei Yamaguchi</title>
-    <link rel="icon" href="images/favicon.ico" />
     <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>実績 | 山口 哲平</title>
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, user-scalable=no"
+      name="description"
+      content="業務委託・受託での生成AI活用から、事業会社での機械学習モデル開発、個人開発まで。背景・アプローチ・成果をまとめた実績一覧。"
     />
-    <link rel="stylesheet" href="assets/css/main.css" />
-    <link rel="stylesheet" href="assets/css/mystyle.css" />
+    <link rel="icon" href="images/favicon.ico" />
+    <meta property="og:title" content="実績 | 山口 哲平" />
+    <meta
+      property="og:description"
+      content="業務委託・受託での生成AI活用から、事業会社での機械学習モデル開発、個人開発まで。"
+    />
+    <meta
+      property="og:image"
+      content="https://yamaguchi-milkcocholate.github.io/portfolio/images/marketing-api.png"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://yamaguchi-milkcocholate.github.io/portfolio/work.html"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+JP:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/site.css" />
   </head>
 
-  <body class="is-preload">
-    <!-- Header -->
-    <section id="header">
-      <header>
-        <span class="image avatar"><img src="images/icon.jpeg" alt="" /></span>
-        <h1 id="logo"><a href="#">山口 哲平</a></h1>
-        <p>データサイエンティスト / 機械学習エンジニア</p>
-      </header>
-      <nav id="nav">
-        <ul>
-          <li><a href="index.html#one" class="active">About</a></li>
-          <li><a href="index.html#background">経歴</a></li>
-          <li><a href="index.html#award">受賞歴</a></li>
-          <li><a href="index.html#skillset">スキルセット</a></li>
-          <li>
-            <a href="work.html#manufacturing-poc"
-              >製造業向けAIのPoC・モック開発（業務委託）</a
+  <body>
+    <a class="skip" href="#manufacturing-poc">本文へスキップ</a>
+
+    <header class="head">
+      <div class="head-in">
+        <div class="head-id">
+          <b><a href="index.html">山口 哲平</a></b>
+          <i>TEPPEI YAMAGUCHI</i>
+        </div>
+        <nav class="head-nav" aria-label="メインナビゲーション">
+          <a href="index.html#about">About</a>
+          <a class="is-current" href="work.html" aria-current="page">Work</a>
+          <a href="index.html#career">Career</a>
+          <a href="index.html#skills">Skills</a>
+          <a class="btn" href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Page head -->
+    <section class="phead">
+      <div class="phead-in">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h1>実績</h1>
+          <p>
+            業務委託・受託での生成AI活用から、事業会社での機械学習モデル開発、個人開発まで。それぞれの背景・アプローチ・成果をまとめています。
+          </p>
+        </div>
+        <nav class="toc" aria-label="実績の目次">
+          <a href="#manufacturing-poc">
+            <span class="n">01</span>
+            <span class="k">業務委託</span>
+            <span class="t"
+              >製造業向けAIシステムのPoC・モックアプリ開発<span class="y"
+                >2025.12 — 現在</span
+              ></span
             >
-          </li>
-          <li>
-            <a href="work.html#marketing-api"
-              >生成AIの自動マーケ分析API（受託案件）</a
+          </a>
+          <a href="#marketing-api">
+            <span class="n">02</span>
+            <span class="k">受託案件</span>
+            <span class="t"
+              >生成AIを活用した自動マーケティング分析API・Webアプリ<span
+                class="y"
+                >2025</span
+              ></span
             >
-          </li>
-          <li>
-            <a href="work.html#ad-targeting-ly"
-              >広告ターゲティングモデル構築（LINEヤフー在籍時）</a
+          </a>
+          <a href="#ad-targeting-ly">
+            <span class="n">03</span>
+            <span class="k">在籍時</span>
+            <span class="t"
+              >広告ターゲティングモデル構築<span class="y">2024.11 — 現在</span></span
             >
-          </li>
-          <li>
-            <a href="work.html#reco-recruit"
-              >レコメンドシステム開発・最適化（リクルート在籍時）</a
+          </a>
+          <a href="#reco-recruit">
+            <span class="n">04</span>
+            <span class="k">在籍時</span>
+            <span class="t"
+              >レコメンドシステム開発・最適化<span class="y"
+                >2022.04 — 2024.10</span
+              ></span
             >
-          </li>
-        </ul>
-      </nav>
-      <footer>
-        <ul class="icons">
-          <li>
-            <a
-              href="https://github.com/yamaguchi-milkcocholate"
-              target="_blank"
-              class="icon brands fa-github"
-              ><span class="label">Github</span></a
+          </a>
+          <a href="#doccosuum">
+            <span class="n">05</span>
+            <span class="k">個人開発</span>
+            <span class="t"
+              >どこ住む（doccosuum）<span class="y">2026.07 — 運営中</span></span
             >
-          </li>
-          <li>
-            <a
-              href="mailto:teppyama.work@gmail.com"
-              class="icon solid fa-envelope"
-              ><span class="label">Email</span></a
-            >
-          </li>
-        </ul>
-      </footer>
+          </a>
+        </nav>
+      </div>
     </section>
 
-    <!-- Wrapper -->
-    <div id="wrapper">
-      <!-- Main -->
-      <div id="main">
-        <!-- One -->
-        <section id="one">
-          <div class="image main" data-position="center">
-            <img src="images/banner.jpg" alt="" />
+    <!-- 01 業務委託 -->
+    <article class="case" id="manufacturing-poc">
+      <div class="case-in">
+        <div>
+          <div class="case-top">
+            <span class="n">01</span>
+            <span class="tag">業務委託</span>
+            <span class="y">2025.12 — 現在</span>
           </div>
-          <div class="container">
-            <header class="major"></header>
-            <!-- === Manufacturing AI PoC (Contract / NDA) === -->
-            <article id="manufacturing-poc" class="work-item">
-              <h3>
-                製造業向けAIシステムのPoC・モックアプリ開発（AIスタートアップ業務委託）
-              </h3>
-              <p class="work-meta">
-                期間：2025年12月〜現在／担当：PoC・実験・モックアプリ開発
-              </p>
-              <ul class="work-points">
-                <li>
-                  カタログ読み取り・図面の差分比較・回路自動設計支援をテーマに、LLM/VLMを活用した手法の設計・検証を担当
-                </li>
-                <li>画像処理による前処理パイプラインの構築・実験</li>
-                <li>AIエージェントの開発、検証結果を確認するためのモックアプリ開発</li>
-                <li>Terraformによる環境構築</li>
-              </ul>
-              <p class="work-meta">
-                ※秘密保持契約のため、プロジェクトの詳細は記載していません
-              </p>
-              <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">LLM</span>
-                <span class="tag">VLM</span>
-                <span class="tag">AI Agent</span>
-                <span class="tag">Image Processing</span>
-                <span class="tag">Terraform</span>
-                <span class="tag">PoC</span>
-              </div>
-            </article>
-          </div>
-
-          <div class="container">
-            <!-- === Auto Marketing Analysis API (Anonymized) === -->
-            <article id="marketing-api" class="work-item">
-              <img
-                src="images/marketing-api.png"
-                alt="生成AIを活用した自動マーケティング分析API"
-                width="500"
-                height="auto"
-              />
-
-              <h3>
-                生成AIを活用した自動マーケティング分析API・Webアプリ開発（受託案件）
-              </h3>
-              <p class="work-meta">
-                期間：2025年／担当：PoC・要件定義・設計・実装・デプロイ
-              </p>
-              <ul class="work-points">
-                <li>
-                  チラシ配布施策後の分析、次回配布施策の提案を自動化するWebアプリおよびAPIを開発
-                </li>
-                <li>Python + FastAPI／GCPでAPI化</li>
-                <li>LLM（OpenAI API）＋LangChainで分析ワークフローを構築</li>
-                <li><strong>分析工数を削減</strong>、意思決定の迅速化に貢献</li>
-              </ul>
-              <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">FastAPI</span>
-                <span class="tag">GCP</span>
-                <span class="tag">OpenAI API</span>
-                <span class="tag">LangChain</span>
-                <span class="tag">Data Engineering</span>
-              </div>
-            </article>
-          </div>
-
-          <div class="container">
-            <!-- === Ad Targeting Model (LINE Yahoo) === -->
-            <article id="ad-targeting-ly" class="work-item">
-              <img
-                src="images/ad-targeting.png"
-                alt="広告ターゲティングモデル構築（LINEヤフー在籍時）"
-                width="500"
-                height="auto"
-              />
-
-              <h3>広告ターゲティングモデル構築（LINEヤフー在籍時）</h3>
-              <p class="work-meta">
-                役割：MLエンジニア／データサイエンティスト<br />
-                体制：要件整理・特徴量設計・モデル学習・A/Bテスト・本番運用
-              </p>
-
-              <h4>背景・課題</h4>
-              <p>
-                大規模ユーザーデータに基づき、広告配信のCTR/CVRの最適化が求められていた。<br />
-                配信効果を最大化するため、ターゲティング精度向上と運用しやすいML基盤の整備が必要だった。
-              </p>
-
-              <h4>アプローチ</h4>
-              <ul class="work-points">
-                <li>LLMを活用して行動ログから多様な特徴量を設計</li>
-                <li>PyTorch／TensorFlowによるベクトル表現学習・分類学習</li>
-                <li>
-                  Spark／Hive
-                  によるデータパイプライン、Airflowでスケジューリング
-                </li>
-                <li>
-                  LLM Judge（LLM-as-a-Judge）による広告配信のオフライン評価システムを構築
-                </li>
-                <li>オンラインA/Bテストで効果検証</li>
-              </ul>
-
-              <h4>成果</h4>
-              <ul class="work-points">
-                <li>
-                  再現性の高いMLパイプラインを整備し、後続施策の展開を加速
-                </li>
-              </ul>
-
-              <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">TensorFlow</span>
-                <span class="tag">PyTorch</span>
-                <span class="tag">Spark</span>
-                <span class="tag">Hive</span>
-                <span class="tag">Airflow</span>
-                <span class="tag">Ranking</span>
-                <span class="tag">A/B Testing</span>
-              </div>
-            </article>
-          </div>
-
-          <div class="container">
-            <!-- === Recommendation System (Recruit) === -->
-            <article id="reco-recruit" class="work-item">
-              <img
-                src="images/reco-recruit.png"
-                alt="レコメンドシステム開発・最適化（リクルート在籍時）"
-                width="500"
-                height="auto"
-              />
-
-              <h3>レコメンドシステム開発・最適化（リクルート在籍時）</h3>
-              <p class="work-meta">
-                役割：MLエンジニア／データサイエンティスト<br />
-                体制：要件整理・特徴量設計・モデル学習・API開発・A/Bテスト・本番運用
-              </p>
-
-              <h4>背景・課題</h4>
-              <p>
-                大規模なユーザー×アイテム環境で、レコメンド精度と事業KPI（資料請求）の向上が求められていた。<br />
-                オンライン配信の可用性を保ちつつ、予測精度向上が課題。
-              </p>
-
-              <h4>アプローチ</h4>
-              <ul class="work-points">
-                <li>
-                  BigQuery
-                  に蓄積されたユーザ行動ログとアイテム情報を集計し、特徴量を抽出
-                </li>
-                <li>
-                  LightGBM のランキング学習（LGBM
-                  Ranker）を用いたレコメンドモデルを構築
-                </li>
-                <li>
-                  モデルの推論APIを
-                  <strong>AWS ECS</strong> 上に実装し、本番配信に統合
-                </li>
-                <li>オンラインA/Bテストにより効果検証を行い、継続的に改善</li>
-              </ul>
-
-              <h4>成果</h4>
-              <ul class="work-points">
-                <li>KPIを改善に貢献</li>
-                <li>
-                  再現性の高いMLパイプラインを整備し、後続の機能追加・施策展開を加速
-                </li>
-              </ul>
-
-              <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">LightGBM</span>
-                <span class="tag">BigQuery</span>
-                <span class="tag">Airflow</span>
-                <span class="tag">Recommendation Systems</span>
-                <span class="tag">Ranking</span>
-                <span class="tag">A/B Testing</span>
-              </div>
-            </article>
-          </div>
-
-        </section>
+          <h2>製造業向けAIシステムのPoC・モックアプリ開発</h2>
+          <p class="lead">
+            AIスタートアップでのAIエンジニア業務委託。カタログ読み取り・図面の差分比較・回路自動設計支援をテーマに、PoC・実験・モックアプリ開発を担当しています。
+          </p>
+          <h3 class="h4">担当していること</h3>
+          <ul class="pts">
+            <li>LLM/VLM を活用した手法の設計・検証</li>
+            <li>画像処理による前処理パイプラインの構築・実験</li>
+            <li>AIエージェントの開発、検証結果を確認するためのモックアプリ開発</li>
+            <li>Terraform による環境構築</li>
+          </ul>
+          <p class="nda">
+            ※
+            秘密保持契約のため、企業名およびプロジェクトの詳細は記載していません。チーム開発のため、上記は本人の担当範囲に限定して記載しています。
+          </p>
+        </div>
+        <aside class="side">
+          <dl>
+            <dt>Period</dt>
+            <dd class="num">2025.12 — 現在</dd>
+            <dt>Position</dt>
+            <dd>AIエンジニア（業務委託）</dd>
+            <dt>Role</dt>
+            <dd>PoC・実験・モックアプリ開発</dd>
+            <dt>Stack</dt>
+            <dd class="stack">
+              <span>Python</span><span>LLM</span><span>VLM</span><span>AI Agent</span><span>Image Processing</span><span>Terraform</span>
+            </dd>
+          </dl>
+        </aside>
       </div>
+    </article>
 
-      <!-- Footer -->
-      <section id="footer">
-        <div class="container">
-          <ul class="copyright">
-            <li>&copy; Untitled. All rights reserved.</li>
-            <li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+    <!-- 02 受託案件 -->
+    <article class="case" id="marketing-api">
+      <div class="case-in">
+        <div>
+          <div class="case-top">
+            <span class="n">02</span>
+            <span class="tag">受託案件</span>
+            <span class="y">2025</span>
+          </div>
+          <h2>生成AIを活用した自動マーケティング分析API・Webアプリ開発</h2>
+          <p class="lead">
+            チラシ配布施策の振り返り分析と、次回配布施策の提案を自動化するWebアプリ・API。PoCからデプロイまでを一人称で担当しました。
+          </p>
+          <figure class="shot">
+            <img
+              src="images/marketing-api.png"
+              alt="自動マーケティング分析API・Webアプリの構成図"
+              width="1536"
+              height="1024"
+              loading="lazy"
+            />
+          </figure>
+          <h3 class="h4">背景・課題</h3>
+          <p class="body">
+            チラシ配布の効果振り返りと次回提案は、データの集計から考察・資料作成までを人手で行っており、分析工数が意思決定のボトルネックになっていました。
+          </p>
+          <h3 class="h4">アプローチ</h3>
+          <ul class="pts">
+            <li>
+              Python + FastAPI／GCP
+              で分析ロジックをAPI化し、Webアプリから利用できる形に集約
+            </li>
+            <li>
+              LLM（OpenAI API）+ LangChain
+              で分析ワークフローを構築し、振り返りから次回提案までを自動生成
+            </li>
+            <li>
+              PoCで実用性を検証したうえで要件定義・設計・実装・デプロイへと進める段階的な進め方を採用
+            </li>
+          </ul>
+          <h3 class="h4">成果</h3>
+          <ul class="pts">
+            <li><strong>分析工数を削減</strong>し、施策の意思決定の迅速化に貢献</li>
+            <li>分析の手順をシステムとして固定化し、属人性を排除</li>
           </ul>
         </div>
-      </section>
+        <aside class="side">
+          <dl>
+            <dt>Period</dt>
+            <dd class="num">2025</dd>
+            <dt>Position</dt>
+            <dd>受託案件</dd>
+            <dt>Role</dt>
+            <dd>PoC・要件定義・設計・実装・デプロイ</dd>
+            <dt>Stack</dt>
+            <dd class="stack">
+              <span>Python</span><span>FastAPI</span><span>GCP</span><span>OpenAI API</span><span>LangChain</span>
+            </dd>
+          </dl>
+        </aside>
+      </div>
+    </article>
+
+    <!-- 03 在籍時（LINEヤフー） -->
+    <article class="case" id="ad-targeting-ly">
+      <div class="case-in">
+        <div>
+          <div class="case-top">
+            <span class="n">03</span>
+            <span class="tag">在籍時の業務</span>
+            <span class="y">2024.11 — 現在</span>
+          </div>
+          <h2>広告ターゲティングモデル構築（LINEヤフー在籍時）</h2>
+          <p class="lead">
+            大規模なユーザー行動データをもとに、広告配信の効果を向上させる行動ターゲティングモデルを、設計から本番運用まで担当。
+          </p>
+          <figure class="shot">
+            <img
+              src="images/ad-targeting.png"
+              alt="広告ターゲティングモデルの構成図"
+              width="1024"
+              height="1024"
+              loading="lazy"
+            />
+          </figure>
+          <h3 class="h4">背景・課題</h3>
+          <p class="body">
+            大規模ユーザーデータに基づき、広告配信の CTR / CVR
+            の最適化が求められていました。配信効果を最大化するため、ターゲティング精度の向上と、運用しやすいML基盤の整備の両方が必要でした。
+          </p>
+          <h3 class="h4">アプローチ</h3>
+          <ul class="pts">
+            <li>LLM を活用して行動ログから多様な特徴量を設計</li>
+            <li>PyTorch／TensorFlow によるベクトル表現学習・分類学習</li>
+            <li>
+              Spark／Hive によるデータパイプライン、Airflow でスケジューリング
+            </li>
+            <li>
+              LLM-as-a-Judge による広告配信のオフライン評価システムを構築
+            </li>
+            <li>オンライン A/B テストで効果検証し、改善サイクルを運用</li>
+          </ul>
+          <h3 class="h4">成果</h3>
+          <ul class="pts">
+            <li>再現性の高いMLパイプラインを整備し、後続施策の展開を加速</li>
+          </ul>
+        </div>
+        <aside class="side">
+          <dl>
+            <dt>Period</dt>
+            <dd class="num">2024.11 — 現在</dd>
+            <dt>Position</dt>
+            <dd>機械学習エンジニア（在籍時の業務）</dd>
+            <dt>Role</dt>
+            <dd>要件整理・特徴量設計・モデル学習・A/Bテスト・本番運用</dd>
+            <dt>Stack</dt>
+            <dd class="stack">
+              <span>Python</span><span>PyTorch</span><span>TensorFlow</span><span>Spark</span><span>Hive</span><span>Airflow</span><span>A/B Testing</span>
+            </dd>
+          </dl>
+        </aside>
+      </div>
+    </article>
+
+    <!-- 04 在籍時（リクルート） -->
+    <article class="case" id="reco-recruit">
+      <div class="case-in">
+        <div>
+          <div class="case-top">
+            <span class="n">04</span>
+            <span class="tag">在籍時の業務</span>
+            <span class="y">2022.04 — 2024.10</span>
+          </div>
+          <h2>レコメンドシステム開発・最適化（リクルート在籍時）</h2>
+          <p class="lead">
+            不動産ポータルサイトにおけるレコメンドモデルの開発と推論API実装。モデリングから本番配信への統合、効果検証までを推進しました。
+          </p>
+          <figure class="shot">
+            <img
+              src="images/reco-recruit.png"
+              alt="レコメンドシステムの構成図"
+              width="1024"
+              height="1024"
+              loading="lazy"
+            />
+          </figure>
+          <h3 class="h4">背景・課題</h3>
+          <p class="body">
+            大規模なユーザー×アイテム環境で、レコメンド精度と事業KPI（資料請求）の向上が求められていました。オンライン配信の可用性を保ちつつ、予測精度を向上させることが課題でした。
+          </p>
+          <h3 class="h4">アプローチ</h3>
+          <ul class="pts">
+            <li>
+              BigQuery
+              に蓄積されたユーザー行動ログとアイテム情報を集計し、特徴量を抽出
+            </li>
+            <li>
+              LightGBM のランキング学習（LGBM
+              Ranker）を用いたレコメンドモデルを構築
+            </li>
+            <li>モデルの推論APIを AWS ECS 上に実装し、本番配信に統合</li>
+            <li>オンライン A/B テストにより効果検証を行い、継続的に改善</li>
+          </ul>
+          <h3 class="h4">成果</h3>
+          <ul class="pts">
+            <li>KPIの改善に貢献</li>
+            <li>
+              再現性の高いMLパイプラインを整備し、後続の機能追加・施策展開を加速
+            </li>
+          </ul>
+          <h3 class="h4">並行して担当した領域</h3>
+          <ul class="pts">
+            <li>メール配信レコメンド、SEO・CMの効果検証</li>
+            <li>来場予測モデルの精度向上</li>
+            <li>LLM活用による社内業務自動化</li>
+          </ul>
+        </div>
+        <aside class="side">
+          <dl>
+            <dt>Period</dt>
+            <dd class="num">2022.04 — 2024.10</dd>
+            <dt>Position</dt>
+            <dd>データサイエンティスト（在籍時の業務）</dd>
+            <dt>Role</dt>
+            <dd>要件整理・特徴量設計・モデル学習・API開発・A/Bテスト・本番運用</dd>
+            <dt>Stack</dt>
+            <dd class="stack">
+              <span>Python</span><span>LightGBM</span><span>BigQuery</span><span>AWS ECS</span><span>Airflow</span><span>A/B Testing</span>
+            </dd>
+          </dl>
+        </aside>
+      </div>
+    </article>
+
+    <!-- 05 個人開発 -->
+    <article class="case" id="doccosuum">
+      <div class="case-in">
+        <div>
+          <div class="case-top">
+            <span class="n">05</span>
+            <span class="tag">個人開発</span>
+            <span class="y">2026.07 — 運営中</span>
+          </div>
+          <h2>どこ住む（doccosuum）— 住まい選びの意思決定支援サービス</h2>
+          <p class="lead">
+            通勤先・実家など複数拠点への所要時間をもとに、住むエリアを統合的に分析・スコアリングするWebサービス。企画から開発・デプロイ・マーケティングまですべて一人で担当し、現在も運営中です。
+          </p>
+          <figure class="shot">
+            <img
+              src="images/doccosuum.jpg"
+              alt="どこ住む（doccosuum）の画面"
+              width="1200"
+              height="1144"
+              loading="lazy"
+            />
+          </figure>
+          <h3 class="h4">背景・課題</h3>
+          <p class="body">
+            住む場所の選択は、通勤・実家・家賃・環境といった複数の軸を同時に見る必要があります。しかし実際には「知っているエリア」の中からしか選べず、条件に合うはずのエリアが検討の土俵に上がらないという問題があります。
+          </p>
+          <h3 class="h4">アプローチ</h3>
+          <ul class="pts">
+            <li>
+              複数拠点への所要時間を統合してエリアをスコアリングし、<strong
+                >認識外のエリアの発見</strong
+              >を支援する分析ロジックを設計
+            </li>
+            <li>
+              住宅ローンシミュレータ（返済内訳・賃貸との純資産比較）を搭載し、購入・賃貸の意思決定を横断で支援
+            </li>
+          </ul>
+          <h3 class="h4">成果・学び</h3>
+          <ul class="pts">
+            <li>
+              企画・要件定義・開発・デプロイ・マーケティングまでを一人で完遂し、公開・運用を継続中
+            </li>
+            <li>
+              ユーザーの意思決定を支援する分析を、プロダクトとして届ける形に落とし込む経験を蓄積
+            </li>
+          </ul>
+        </div>
+        <aside class="side">
+          <dl>
+            <dt>Period</dt>
+            <dd class="num">2026.07 — 運営中</dd>
+            <dt>Position</dt>
+            <dd>個人開発</dd>
+            <dt>Role</dt>
+            <dd>企画・要件定義・開発・デプロイ・マーケティング</dd>
+            <dt>Stack</dt>
+            <dd class="stack">
+              <span>TypeScript</span><span>Vite</span><span>Cloudflare Pages</span><span>Vitest</span><span>Playwright</span><span>GA4</span>
+            </dd>
+            <dt>Link</dt>
+            <dd>
+              <a
+                class="link"
+                href="https://doccosuum.pages.dev"
+                target="_blank"
+                rel="noopener"
+                >doccosuum.pages.dev</a
+              >
+            </dd>
+          </dl>
+        </aside>
+      </div>
+    </article>
+
+    <div class="backline">
+      <a href="index.html">← トップへ戻る</a>
+      <a href="index.html#contact">お問い合わせ →</a>
     </div>
 
-    <!-- Scripts -->
-    <script src="assets/js/jquery.min.js"></script>
-    <script src="assets/js/jquery.scrollex.min.js"></script>
-    <script src="assets/js/jquery.scrolly.min.js"></script>
-    <script src="assets/js/browser.min.js"></script>
-    <script src="assets/js/breakpoints.min.js"></script>
-    <script src="assets/js/util.js"></script>
-    <script src="assets/js/main.js"></script>
+    <footer class="foot">
+      <div class="foot-in">
+        <span>© 2026 Teppei Yamaguchi</span>
+        <div class="foot-links">
+          <a href="https://github.com/yamaguchi-milkcocholate" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://note.com/tepp_yama_blog" target="_blank" rel="noopener">note</a>
+          <a href="https://www.kaggle.com/teppeiyamaguchi" target="_blank" rel="noopener">Kaggle</a>
+          <a href="mailto:teppyama.work@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
   </body>
 </html>

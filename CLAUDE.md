@@ -27,16 +27,19 @@ python3 -m http.server 8000  # http://localhost:8000
 
 ## 構成とアーキテクチャ
 
-- HTML5 UP の「Read Only」テンプレート（CCA 3.0 ライセンス）がベース。テンプレート由来のコード（`assets/css/main.css`、`assets/js/*`、`assets/sass/`）は原則触らず、カスタムスタイルは `assets/css/mystyle.css` に追加する。
-- ページは2枚のみ:
-  - `index.html` — About・経歴・資格・受賞歴・スキルセット
-  - `work.html` — 実績詳細（`#marketing-api`、`#ad-targeting-ly`、`#reco-recruit` のアンカーで区切られたセクション）
-- **サイドバーのナビゲーション（`<nav id="nav">`）は index.html と work.html で重複しており、実績の追加・変更時は両方を手動で同期する必要がある。**
-- `assets/sass/` に Sass ソースがあるが、コンパイルの仕組みはリポジトリにない（テンプレート付属のまま）。スタイル変更は `mystyle.css` の直接編集で行う。
-- `mystyle.css` には経歴タイムライン用のカスタムクラス（`keireki-*` プレフィックス）が定義されている。
-- `images/` に実績のサムネイル画像（OGP画像 `marketing-api.png` を含む）。
-- `profile/` は副業サイト（Offers・CrowdWorks・Lancers）向けプロフィール文面（Markdown）。`profile/prev/` は旧版のアーカイブ。サイト本体からは参照されない。プロフィールの実績・経歴は `index.html` / `work.html` の内容と同期させること。
-- `docs/claude_plans/` は Claude Code 向けの作業計画メモ。着手前に `next.md` を確認し、完了したタスクは更新すること。
+2026-08 に HTML5 UP のテンプレートから離脱し、素の HTML + 自作 CSS で全面的に作り直した（デザイン検討の経緯は `docs/design/redesign-2026.md`）。
+
+- **スタイルは `assets/css/site.css` の1枚のみ**。index / work 共通で、CSS 変数（`:root`）＋ Grid で構成する。JavaScript は使っていない（スムーススクロールは `scroll-behavior` で実現）。
+- ページは2枚:
+  - `index.html` — Hero（実績インデックス付き）／ できること／実績カード／経歴／スキル／資格・発表／Contact
+  - `work.html` — 実績のケーススタディ。アンカーは `#manufacturing-poc`、`#marketing-api`、`#ad-targeting-ly`、`#reco-recruit`、`#doccosuum`
+- **実績は index のカードと work のケーススタディで二重に持っている。追加・変更時は両方を更新すること。** ヘッダーのナビ（`.head-nav`）も両ページに重複しているため同様。
+- 実績の並び順は年度順ではなく **業務委託 → 受託案件 → 在籍時 → 個人開発**（ユーザー指定。個人開発は優先度が低い）。index のヒーローのインデックス・実績カード・work の目次・ケース順すべてこの順で揃える。
+- デザインの原則: 罫線と余白で構成する Editorial Minimal。アクセント色は1つ（`--accent`）だけを、ラベル・リンク・現職マーカーに限って使う。`prefers-color-scheme: dark` に対応済みで、色は必ず CSS 変数経由で指定する。
+- フォントは Google Fonts の IBM Plex Sans JP / IBM Plex Mono。年月・技術タグ・ラベルは等幅（`--mono`）、数値は `tabular-nums`。
+- `images/` に実績画像（OGP画像 `marketing-api.png` を含む）。**追加する画像は幅1200px程度に縮小し、スクリーンショットは JPEG 化する**（`sips` で可）。`img` には `width` / `height` / `loading="lazy"` を付ける。
+- `profile/` は副業サイト（Offers・CrowdWorks・Lancers）向けプロフィール文面（Markdown）。`profile/master.md` が唯一の情報源で、サイト別ファイルはそこからの抜粋。`profile/prev/` は旧版のアーカイブ。サイト本体からは参照されない。プロフィールの実績・経歴は `index.html` / `work.html` の内容と同期させること。
+- `docs/claude_plans/` は Claude Code 向けの作業計画メモ。着手前に `next.md` を確認し、完了したタスクは更新すること。`docs/design/` はデザイン方針のドキュメント。
 
 ## 言語・表記
 
