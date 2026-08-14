@@ -264,13 +264,47 @@ Claude Design プロジェクト「Portfolio 2026 — 山口哲平」に、方�
 
 そのため3案とも人物画像は**プレースホルダー**にしてある。方針（実写に差し替え／画像なし／別のマーク）が決まり次第、確定する。
 
+## 9-3. Phase 3 の成果（2026-08-14）
+
+ユーザー選択（**1c テクニカル・グリッド** / **人物画像なし**）に基づき、全ページのモックを作成した。
+
+| ファイル | 対応 | 内容 |
+|---|---|---|
+| `Index.dc.html` | index.html | Header / Hero＋実績インデックス / できること / 実績カード5件 / 経歴 / スキル7分類 / 資格・発表 / Contact / Footer |
+| `Work.dc.html` | work.html | ページ見出し＋目次 / ケーススタディ5件（本文＋右サイドに Period・Position・Role・Stack を sticky 配置） |
+| `Hero.dc.html` | — | 検討用のヒーロー3案（アーカイブ） |
+
+決定した設計:
+
+- 実績は index に**カード5件**、work に**ケーススタディ5件**。両ページのアンカー（`#marketing-api` 等）は既存を維持し、`#doccosuum` を新規追加
+- ケーススタディは「背景・課題 → アプローチ → 成果」で統一。NDA案件のみ「担当していること」＋注記に置換し、成果の記述を持たせない
+- サイドバーの実績リンク二重管理を廃止し、共通ヘッダーは `About / Work / Career / Skills / Contact` に固定
+- スキルは `master.md` の7分類をそのまま採用（07 画像処理はワイドカード）
+- ダークモード用のトークンを `prefers-color-scheme` で定義済み（移植時にそのまま使える）
+- 画像は現状すべてプレースホルダー。移植時に既存の `marketing-api.png` / `ad-targeting.png` / `reco-recruit.png` を充て、「どこ住む」のみ新規撮影が必要
+
 ## 10. 次のステップ
 
 - [x] Claude Design への接続許可
-- [x] Phase 1-2: Design プロジェクト作成 → ヒーロー3案作成
-- [ ] ユーザー: ヒーロー案（1a / 1b / 1c）の選択、人物画像の方針決定
-- [ ] ユーザー: 「どこ住む」のスクリーンショットを用意（PC/SP どちらか1枚でよい。`images/doccosuum.png` として配置）
-- [ ] Phase 3-4: 全セクションのモック作成 → コメント反映
-- [ ] Phase 5: リポジトリへ移植（`index.html` → `work.html`）、旧テンプレート資産の削除、CLAUDE.md 更新
-- [ ] Phase 6: ローカル確認・機密チェック → コミット
-- [ ] `master.md` ↔ サイト ↔ 副業サイト用プロフィールの整合確認（`docs/claude_plans/next.md` タスク4・5もここで消化）
+- [x] Phase 1-2: Design プロジェクト作成 → ヒーロー3案作成 → 1c を選択
+- [x] Phase 3: index / work の全セクションを作成
+- [x] Phase 4: ユーザーレビュー（文言の推敲、実績の並びを優先度順へ変更）→ 反映
+- [x] ユーザー: 「どこ住む」のスクリーンショットを用意
+- [x] Phase 5: リポジトリへ移植、旧テンプレート資産の削除、CLAUDE.md 更新
+- [x] Phase 6: ローカル確認（PC / モバイル。コンソールエラーなし）
+- [ ] 機密チェック → コミット
+- [ ] `master.md` の実績順の変更を副業サイト用ファイル（`offers.md` / `cloud_works.md` / `lancers.md`）へ反映するか判断（`docs/claude_plans/next.md` タスク8）
+
+## 11. Phase 5 の実施内容（2026-08-14）
+
+| 項目 | 内容 |
+|---|---|
+| 追加 | `assets/css/site.css` — index / work 共通の単一スタイルシート（CSS変数・Grid・ダークモード・レスポンシブ） |
+| 置換 | `index.html`（8セクション）、`work.html`（ケーススタディ5件） |
+| 削除 | `assets/css/main.css`、`assets/css/fontawesome-all.min.css`、`assets/css/mystyle.css`、`assets/js/`（jQuery 4本を含む）、`assets/webfonts/`、`assets/sass/` |
+| 画像 | `images/doccosuum.jpg` を追加（幅1200px・JPEG で 299KB。受領した PNG は 1.4MB あったため変換）。既存3枚をケーススタディに設定 |
+| 実装 | **JavaScript ゼロ**。スムーススクロールは `scroll-behavior`、装飾モーションなし。`user-scalable=no` を撤廃し、`lang="ja"`・skip link・`aria-current`・`loading="lazy"` を追加 |
+
+実績の並びは全箇所で **業務委託 → 受託案件 → 在籍時 → 個人開発**（`profile/master.md`「4. 実績」も同順に修正済み）。
+
+未使用になった画像: `images/icon.jpeg`（著作権上の懸念があるアニメ画像）、`banner.jpg`、`avatar.jpg`、`pic01–03.jpg`（テンプレート付属）。削除はユーザー判断。
