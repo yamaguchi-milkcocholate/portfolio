@@ -1,0 +1,16 @@
+{
+  "name": "portfolio-pdf",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "images": "./scripts/prepare-images.sh",
+    "export": "slidev export --format pdf --output dist/yamaguchi-teppei-portfolio.pdf --timeout 60000",
+    "pdf": "npm run images && npm run export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.0.0",
+    "@slidev/theme-default": "^0.25.0",
+    "playwright-chromium": "^1.50.0"
+  }
+}
