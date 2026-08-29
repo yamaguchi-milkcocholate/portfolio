@@ -1,5 +1,5 @@
 node_modules/
 dist/
 .slidev/
-# ../images から生成する軽量版（scripts/prepare-images.sh で再生成できる）
+# ../../images から生成する軽量版（scripts/prepare-images.sh で再生成できる）
 public/images/

@@ -39,8 +39,8 @@ python3 -m http.server 8000  # http://localhost:8000
 - フォントは Google Fonts の IBM Plex Sans JP / IBM Plex Mono。年月・技術タグ・ラベルは等幅（`--mono`）、数値は `tabular-nums`。
 - `images/` に実績画像（OGP画像 `marketing-api.png` を含む）。**追加する画像は幅1200px程度に縮小し、スクリーンショットは JPEG 化する**（`sips` で可）。`img` には `width` / `height` / `loading="lazy"` を付ける。
 - `profile/` は副業サイト（Offers・CrowdWorks・Lancers）向けプロフィール文面（Markdown）。`profile/master.md` が唯一の情報源で、サイト別ファイルはそこからの抜粋。`profile/prev/` は旧版のアーカイブ。サイト本体からは参照されない。プロフィールの実績・経歴は `index.html` / `work.html` の内容と同期させること。
-- `pdf/` は副業サイトへ提出するPDF版ポートフォリオ（Slidev製・全11ページ）。サイトをPDF変換するのではなく**PDF専用の別ソース**として持つ。`cd pdf && npm run pdf` で `pdf/dist/` に出力。デザインは `assets/css/site.css` を `pdf/style.css` に移植したもの（ダークモードなしのライト固定）。詳細は `pdf/README.md`。
-- **実績・経歴の変更は `index.html` / `work.html` / `pdf/slides.md` の3か所に反映すること。** 情報源は `profile/master.md`。
+- `pdf/` は副業サイトへ提出するPDF版ポートフォリオ（Slidev製）。サイトをPDF変換するのではなく**PDF専用の別ソース**として持つ。バージョンごとにサブディレクトリで管理しており、現行版は `pdf/v1/`（旧版。全11ページ）。`cd pdf/v1 && npm run pdf` で `pdf/v1/dist/` に出力。デザインは `assets/css/site.css` を `pdf/v1/style.css` に移植したもの（ダークモードなしのライト固定）。詳細は `pdf/v1/README.md`。
+- **実績・経歴の変更は `index.html` / `work.html` / 現行の `pdf/vN/slides.md` の3か所に反映すること。** 情報源は `profile/master.md`。
 - `docs/claude_plans/` は Claude Code 向けの作業計画メモ。着手前に `next.md` を確認し、完了したタスクは更新すること。`docs/design/` はデザイン方針のドキュメント。
 
 ## 言語・表記
