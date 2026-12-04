@@ -41,6 +41,7 @@ python3 -m http.server 8000  # http://localhost:8000
 - `profile/` は副業サイト（Offers・CrowdWorks・Lancers）向けプロフィール文面（Markdown）。`profile/master.md` が唯一の情報源で、サイト別ファイルはそこからの抜粋。`profile/prev/` は旧版のアーカイブ。サイト本体からは参照されない。プロフィールの実績・経歴は `index.html` / `work.html` の内容と同期させること。
 - `pdf/` は副業サイトへ提出するPDF版ポートフォリオ（Slidev製）。サイトをPDF変換するのではなく**PDF専用の別ソース**として持つ。バージョンごとにサブディレクトリで管理しており、現行版は `pdf/v1/`（旧版。全11ページ）。`cd pdf/v1 && npm run pdf` で `pdf/v1/dist/` に出力。デザインは `assets/css/site.css` を `pdf/v1/style.css` に移植したもの（ダークモードなしのライト固定）。詳細は `pdf/v1/README.md`。
 - **実績・経歴の変更は `index.html` / `work.html` / 現行の `pdf/vN/slides.md` の3か所に反映すること。** 情報源は `profile/master.md`。
+- 職務経歴書は `pdf/v3/職務経歴書.md` が原稿。`node pdf/v3/build_pdf.mjs` で `pdf/v3/<作成日>_職務経歴書.pdf` を作る（部品は `pdf/v1` の `marked` と `playwright-chromium`）。経歴を変えたら、原稿の「作成日」を更新して作り直す。
 - `docs/claude_plans/` は Claude Code 向けの作業計画メモ。着手前に `next.md` を確認し、完了したタスクは更新すること。`docs/design/` はデザイン方針のドキュメント。
 
 ## 言語・表記
