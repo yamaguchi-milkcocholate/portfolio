@@ -32,9 +32,9 @@ python3 -m http.server 8000  # http://localhost:8000
 - **スタイルは `assets/css/site.css` の1枚のみ**。index / work 共通で、CSS 変数（`:root`）＋ Grid で構成する。JavaScript は使っていない（スムーススクロールは `scroll-behavior` で実現）。
 - ページは2枚:
   - `index.html` — Hero（実績インデックス付き）／ できること／実績カード／経歴／スキル／資格・発表／Contact
-  - `work.html` — 実績のケーススタディ。アンカーは `#manufacturing-poc`、`#marketing-api`、`#ad-targeting-ly`、`#reco-recruit`、`#doccosuum`
+  - `work.html` — 実績のケーススタディ。アンカーは `#manufacturing-poc`、`#marketing-api`、`#fde-poc`、`#ad-targeting-ly`、`#reco-recruit`（個人開発「どこ住む」は 2026-12 にサイトから外した）
 - **実績は index のカードと work のケーススタディで二重に持っている。追加・変更時は両方を更新すること。** ヘッダーのナビ（`.head-nav`）も両ページに重複しているため同様。
-- 実績の並び順は年度順ではなく **業務委託 → 受託案件 → 在籍時 → 個人開発**（ユーザー指定。個人開発は優先度が低い）。index のヒーローのインデックス・実績カード・work の目次・ケース順すべてこの順で揃える。
+- 実績の並び順は年度順ではなく **業務委託 → 受託案件 → 在籍時（新しい順）**（ユーザー指定。個人開発は優先度が低く、現在は載せていない）。index のヒーローのインデックス・実績カード・work の目次・ケース順すべてこの順で揃える。
 - デザインの原則: 罫線と余白で構成する Editorial Minimal。アクセント色は1つ（`--accent`）だけを、ラベル・リンク・現職マーカーに限って使う。`prefers-color-scheme: dark` に対応済みで、色は必ず CSS 変数経由で指定する。
 - フォントは Google Fonts の IBM Plex Sans JP / IBM Plex Mono。年月・技術タグ・ラベルは等幅（`--mono`）、数値は `tabular-nums`。
 - `images/` に実績画像（OGP画像 `marketing-api.png` を含む）。**追加する画像は幅1200px程度に縮小し、スクリーンショットは JPEG 化する**（`sips` で可）。`img` には `width` / `height` / `loading="lazy"` を付ける。
